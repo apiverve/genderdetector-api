@@ -1,6 +1,6 @@
 # [Gender Detector API](https://apiverve.com/marketplace/genderdetector?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Gender Detector is a gender prediction API that estimates the likely gender of a person from their name. Pass a first name and get back the predicted gender as JSON, ready for salutations, profile defaults, or audience analysis.
+Gender Detector is a gender prediction API that estimates the likely gender of a person from their name. Pass a first name, and optionally a two-letter country code for the answer people in that country would give (Andrea is male in Italy), and get back the predicted gender as JSON, ready for salutations, profile defaults, or audience analysis.
 
 The Gender Detector API provides a simple, reliable way to integrate gender detector functionality into your applications. Built for developers who need production-ready gender detector capabilities without the complexity of building from scratch.
 
@@ -215,6 +215,7 @@ A real response from the Gender Detector API:
     "name": "John Mcdonald",
     "country": "US",
     "detected": true,
+    "countrySpecific": true,
     "gender": "male"
   }
 }
