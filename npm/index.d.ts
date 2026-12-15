@@ -25,10 +25,11 @@ declare module '@apiverve/genderdetector' {
 
 
   interface GenderDetectorData {
-      name:     null | string;
-      country:  null | string;
-      detected: boolean | null;
-      gender:   null | string;
+      name:            null | string;
+      country:         null | string;
+      detected:        boolean | null;
+      countrySpecific: boolean | null;
+      gender:          null | string;
   }
 
   export default class genderdetectorWrapper {
