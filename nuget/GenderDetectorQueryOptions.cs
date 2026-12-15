@@ -17,7 +17,7 @@ namespace APIVerve.API.GenderDetector
         public string Name { get; set; }
 
         /// <summary>
-        /// The country code for the name (e.g., US). Recorded and echoed back in the response, but detection does not yet vary by country - the same name returns the same gender whichever code you pass
+        /// Optional ISO 3166-1 alpha-2 country code (e.g., IT). When sent, the name is first looked up in that country's list from the WIPO World Gender-Name Dictionary 2.0, so Andrea returns male for IT. Names missing from that country's list, or no code at all, use the global prediction. UK is read as GB
         /// </summary>
         [JsonProperty("country")]
         public string Country { get; set; }

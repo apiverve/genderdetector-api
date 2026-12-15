@@ -1,7 +1,7 @@
 Gender Detector API
 ============
 
-Gender Detector is a gender prediction API that estimates the likely gender of a person from their name. Pass a first name and get back the predicted gender as JSON, ready for salutations, profile defaults, or audience analysis.
+Gender Detector is a gender prediction API that estimates the likely gender of a person from their name. Pass a first name, and optionally a two-letter country code for the answer people in that country would give (Andrea is male in Italy), and get back the predicted gender as JSON, ready for salutations, profile defaults, or audience analysis.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.GenderDetector.svg)](https://www.nuget.org/packages/APIVerve.API.GenderDetector)
@@ -378,6 +378,7 @@ using (var apiClient = new GenderDetectorAPIClient("[YOUR_API_KEY]"))
     "name": "John Mcdonald",
     "country": "US",
     "detected": true,
+    "countrySpecific": true,
     "gender": "male"
   }
 }

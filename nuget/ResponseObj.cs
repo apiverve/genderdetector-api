@@ -41,6 +41,9 @@ namespace APIVerve.API.GenderDetector
         [JsonProperty("detected")]
         public bool? Detected { get; set; }
 
+        [JsonProperty("countrySpecific")]
+        public bool? CountrySpecific { get; set; }
+
         [JsonProperty("gender")]
         public string Gender { get; set; }
     }
