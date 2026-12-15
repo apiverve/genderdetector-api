@@ -59,12 +59,14 @@ class GenderdetectorData {
   String? name;
   String? country;
   bool? detected;
+  bool? countrySpecific;
   String? gender;
 
   GenderdetectorData({
     this.name,
     this.country,
     this.detected,
+    this.countrySpecific,
     this.gender,
   });
 
@@ -72,6 +74,7 @@ class GenderdetectorData {
       name: json['name'],
       country: json['country'],
       detected: json['detected'],
+      countrySpecific: json['countrySpecific'],
       gender: json['gender'],
     );
 }

@@ -1,6 +1,6 @@
 # Gender Detector API - Dart/Flutter Client
 
-Gender Detector is a gender prediction API that estimates the likely gender of a person from their name. Pass a first name and get back the predicted gender as JSON, ready for salutations, profile defaults, or audience analysis.
+Gender Detector is a gender prediction API that estimates the likely gender of a person from their name. Pass a first name, and optionally a two-letter country code for the answer people in that country would give (Andrea is male in Italy), and get back the predicted gender as JSON, ready for salutations, profile defaults, or audience analysis.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_genderdetector.svg)](https://pub.dev/packages/apiverve_genderdetector)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_genderdetector: ^1.2.7
+  apiverve_genderdetector: ^1.2.8
 ```
 
 Then run:
@@ -56,6 +56,7 @@ void main() async {
     "name": "John Mcdonald",
     "country": "US",
     "detected": true,
+    "countrySpecific": true,
     "gender": "male"
   }
 }
